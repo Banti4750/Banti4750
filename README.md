@@ -96,6 +96,29 @@ mindset: "Backend-first. Reliability over hype."
 
 ---
 
+## 📊 Contribution Insights
+
+<div align="center">
+
+<!-- GitHub Stats (stable mirror endpoint) -->
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Banti4750&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&title_color=6366f1&icon_color=06b6d4" height="180"/>
+
+<!-- Streak stats — shows total contributions, current/longest streak -->
+<img src="https://streak-stats.demolab.com?user=Banti4750&theme=tokyonight&hide_border=true&ring=6366f1&fire=06b6d4&currStreakLabel=6366f1" height="180"/>
+
+</div>
+
+
+<div align="center">
+
+<!-- Open-source contribution graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Banti4750&theme=tokyo-night&hide_border=true&bg_color=00000000&color=6366f1&line=06b6d4&point=ffffff&area=true" alt="Contribution Activity Graph" width="100%"/>
+
+</div>
+
+
+---
+
 
 
 ## 🏆 GitHub Trophies
@@ -117,7 +140,6 @@ mindset: "Backend-first. Reliability over hype."
 <img src="https://komarev.com/ghpvc/?username=Banti4750&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views"/>
 
 </div>
-
 
 
 <div align="center">
